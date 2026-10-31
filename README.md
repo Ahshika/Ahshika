@@ -9,6 +9,7 @@ I like shipping **complete products**: offline-first apps, real installers and t
 ```text
 DRAWING   ahmed.dwg           STATUS   open to work
 ROLE      full-stack · AI     PORTFOLIO ahshika.github.io
+GAMES     AH//GAMES           PLAY      ahshika.github.io/games
 ```
 
 #### Featured
@@ -21,6 +22,16 @@ ROLE      full-stack · AI     PORTFOLIO ahshika.github.io
 | [**FixTrack**](https://github.com/Ahshika/FixTrack) | Repair-shop and POS system for Windows and Android. The shop PC is the server, and it works fully offline. | Flutter · Dart · SQLite · Firebase |
 | [**NightGold V3**](https://github.com/Ahshika/NightGold-Password-Manager) | Password manager and file locker for Windows, unlocked by a TOTP code and encrypted with AES-256. | Electron · React · SQLite |
 
+#### Games
+
+<a href="https://ahshika.github.io/games/"><img src="https://ahshika.github.io/games/og.png" width="100%" alt="AH//GAMES — open the games portfolio"></a>
+
+My games have their own portfolio, built like a console's game-select screen: press start, pick a title, read the briefing.
+
+| Game | What it is | Stack |
+|---|---|---|
+| [**One Brain**](https://github.com/Ahshika/One-Brain) · [play](https://ahshika.github.io/games/) | Daily brain-puzzle game for Android: one shared daily puzzle plus an endless Challenge Path that creates its own stages. 8 procedural puzzle types, Arabic and English. | Java · Android SDK · Material 3 |
+
 <details>
 <summary><b>More projects</b></summary>
 
@@ -29,6 +40,7 @@ ROLE      full-stack · AI     PORTFOLIO ahshika.github.io
 - [**Wedding Decor Bot**](https://github.com/Ahshika/wedding-decor-bot): Messenger and WhatsApp sales assistant that speaks Egyptian Arabic (Node.js, Gemini)
 - [**Password Generator V2**](https://github.com/Ahshika/Password-Generator-V2) and [**V1**](https://github.com/Ahshika/Password-Generator-V1): the first two versions of NightGold
 - [**ahmed.dwg**](https://github.com/Ahshika/Ahshika.github.io): my portfolio, drawn as a CAD file
+- [**AH//GAMES**](https://github.com/Ahshika/games): my games portfolio, a game-select screen with gamepad controls
 
 </details>
 
@@ -53,6 +65,7 @@ ROLE      full-stack · AI     PORTFOLIO ahshika.github.io
 #### Contact
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ahshika.github.io-151a20?style=flat-square)](https://ahshika.github.io)
+[![Games](https://img.shields.io/badge/Games-AH%2F%2FGAMES-7c5cff?style=flat-square)](https://ahshika.github.io/games/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--hassan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-hassan-3098623ba/)
 [![Email](https://img.shields.io/badge/Email-ahmedhassanshika655%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ahmedhassanshika655@gmail.com)
 [![CV](https://img.shields.io/badge/CV-PDF-39d9ac?style=flat-square)](https://ahshika.github.io/cv/Ahmed-Hassan-CV-EN.pdf)
